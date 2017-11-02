@@ -6,3 +6,7 @@
 #Finaliza el programa.
 li $v0, 10 
 syscall
+***
+
+
+***
