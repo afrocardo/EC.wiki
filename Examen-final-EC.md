@@ -1,0 +1,1 @@
+Un ejercicio del tema 2, otro del tema 3, otro del tema 6, otro del tema 7 y luego una modificación de una jar o algo de eso de monoprocesador o multiprocesador, según le de(tema 4 y 5)
